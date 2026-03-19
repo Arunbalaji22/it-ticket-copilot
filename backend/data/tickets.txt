@@ -1,0 +1,5 @@
+VPN not connecting - Restart VPN service and check credentials
+Email not syncing - Reconfigure Outlook settings
+System running slow - Clear temp files and restart
+WiFi disconnecting - Update network drivers
+Blue screen error - Check RAM and reinstall drivers
